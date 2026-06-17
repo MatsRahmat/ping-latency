@@ -1,0 +1,1 @@
+pyinstaller --onefile --add-data "icon.ico;images" --icon=icon.ico main.py
